@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Farmer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="farmer.css">
+    <script src="farmer.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🌾 Add Farmer Record</h1>
+
+    <input type="hidden" id="editIndex">
+
+    <input type="text"
+           id="name"
+           placeholder="Farmer Name">
+
+    <input type="tel"
+           id="mobile"
+           placeholder="Mobile Number">
+
+    <input type="text"
+           id="village"
+           placeholder="Village Name">
+
+    <input type="text"
+           id="crop"
+           placeholder="Crop Name">
+
+    <input type="text"
+           id="land"
+           placeholder="Land Area (Acres)">
+
+    <button onclick="saveFarmer()">
+        Save Record
+     </button>
+  
+   <br><br>
+        
+
+    <a href="dashboard.html">
+        Back to Dashboard
+    </a>
+
+</div>
+</body>
+</html>

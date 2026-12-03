@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Records</title>
+    <link rel="stylesheet" href="records.css">
+    
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🌾 Farmer Records</h1>
+
+    <input type="text"
+           id="search"
+           placeholder="Search Farmer"
+           onkeyup="searchFarmer()">
+
+    <div class="table-container">
+    <table>
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Mobile</th>
+                <th>Village</th>
+                <th>Crop</th>
+                <th>Land</th>
+                <th>Action</th>
+                
+            </tr>
+        </thead>
+
+        <tbody id="recordsBody">
+
+        </tbody>
+        
+
+    </table>
+</div>
+
+    <a href="dashboard.html" class="back-btn">
+        ⬅ Back to Dashboard
+    </a>
+
+</div>
+
+
+<script src="records.js"></script>
+</body> 
+</html>

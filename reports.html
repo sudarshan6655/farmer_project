@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Reports</title>
+    <link rel="stylesheet" href="reports.css">
+    
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📊 Farmer Reports Dashboard</h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <h2 id="totalFarmers">0</h2>
+            <p>Total Farmers</p>
+        </div>
+
+        <div class="card">
+            <h2 id="totalRecords">0</h2>
+            <p>Total Records</p>
+        </div>
+
+        <div class="card">
+            <h2 id="totalLand">0</h2>
+            <p>Total Acres</p>
+        </div>
+
+    </div>
+
+    <h2>📋 Summary Report</h2>
+
+    <button onclick="exportData()">
+    Export to Excel
+    </button>
+
+
+    <button onclick="window.print()">
+    Print Report
+    </button>
+
+    <div class="table-container">
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Village</th>
+                <th>Crop</th>
+                <th>Land</th>
+            </tr>
+        </thead>
+
+        <tbody id="reportTable"></tbody>
+        
+    </table>
+    </div>
+
+
+    <h2>Crop Wise Report</h2>
+
+    <table>
+        <thead>
+            <tr>
+               <th>Crop</th>
+               <th>Number of Farmers</th>
+            </tr>
+        </thead>
+    <tbody id="cropReportBody"></tbody>
+    </table>
+
+
+    <h2>Village Wise Report</h2>
+
+    <table>
+        <thead>
+           <tr>
+            <th>Village</th>
+            <th>Number of Farmers</th>
+           </tr>
+        </thead>
+      <tbody id="villageReportBody"></tbody>
+    </table>
+
+
+      <h2>Crop Statistics</h2>
+      <div id="cropStats"></div>
+
+      <h2>Crop Statistics Chart</h2>
+      <canvas id="cropChart"></canvas>
+
+
+    <a href="dashboard.html" class="btn">
+        ⬅ Back to Dashboard
+    </a>
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="reports.js"></script>
+</body>
+</html>

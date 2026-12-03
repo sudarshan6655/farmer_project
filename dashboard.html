@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="dashboard.css">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>🌾 Farmer App</h2>
+
+    <a href="dashboard.html"><i class="fas fa-home"></i>Dashboard</a>
+    <a href="farmer.html"><i class="fas fa-user-plus"></i>Add Farmer</a>
+    <a href="records.html"><i class="fas fa-table"></i>Records</a>
+    <a href="reports.html"><i class="fas fa-chart-bar"></i>Reports</a>
+    <a href="login.html"><i class="fas fa-right-from-bracket"></i>Logout</a>
+</div>
+
+<div class="main">
+
+    <h1>Farmer Dashboard</h1>
+
+    <div class="welcome-box">
+    <h2 id="welcome">
+        🌾 Welcome to Farmer Record Management System
+    </h2>
+
+    <p>
+        Manage farmer records easily and efficiently.
+    </p>
+   </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <p>Total Farmers</p>
+            <h1 id="totalFarmers">0</h1>
+        </div>
+
+        <div class="card">
+            <p>Active Crops</p>
+            <h1 id="activeCrops">0</h1>
+        </div>
+
+        <div class="card">
+            <p>Total Records</p>
+            <h1 id="totalRecords">0</h1>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="quick-actions">
+
+    <div class="action-card"
+        onclick="window.location.href='farmer.html'">
+        Add Farmer
+    </div>
+
+    <div class="action-card"
+        onclick="window.location.href='records.html'">
+        View Records
+    </div>
+
+    <div class="action-card"
+        onclick="window.location.href='reports.html'">
+        Reports
+    </div>
+
+    <a href="login.html" class="btn">
+    Logout
+</a>
+
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

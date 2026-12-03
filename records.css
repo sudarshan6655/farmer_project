@@ -1,0 +1,121 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f4f8f4;
+}
+
+.container{
+    width:90%;
+    margin:30px auto;
+}
+
+h1{
+    text-align:center;
+    color:#2e7d32;
+}
+
+#search{
+    width:100%;
+    padding:12px;
+    margin-bottom:20px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+th{
+    background:#2e7d32;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:12px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+    background:#f1f8e9;
+}
+
+.delete-btn{
+    background:red;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.back-btn{
+    display:inline-block;
+    margin-top:20px;
+    text-decoration:none;
+    background:#2e7d32;
+    color:white;
+    padding:10px 20px;
+    border-radius:8px;
+}
+button{
+    padding:8px 15px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    margin:2px;
+}
+
+.table-container{
+    overflow-x:auto;
+}
+
+
+
+
+
+
+
+@media screen and (max-width:768px){
+
+    body{
+        padding:15px;
+    }
+
+    .container{
+        width:95%;
+        margin:auto;
+    }
+
+    input,
+    select,
+    button{
+        width:100%;
+        margin-bottom:10px;
+        box-sizing:border-box;
+        font-size:16px;
+    }
+
+    table{
+        width:100%;
+        display:block;
+        overflow-x:auto;
+        white-space:nowrap;
+    }
+
+    th,
+    td{
+        padding:10px;
+        font-size:14px;
+    }
+
+    h1{
+        text-align:center;
+        font-size:26px;
+    }
+}
